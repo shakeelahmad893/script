@@ -1,0 +1,4 @@
+temp_inputs/
+progress.json
+__pycache__/
+*.pyc
